@@ -190,7 +190,7 @@ importers:
         version: 0.4.11(prettier@3.9.9)
       '@langri-sha/projen-project':
         specifier: 0.56.0
-        version: 0.56.0(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.9.0)(typescript@6.0.3)
+        version: 0.56.0(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)
       '@langri-sha/tsconfig':
         specifier: ^3.0.0
         version: 3.0.0(typescript@6.0.3)
@@ -201,8 +201,8 @@ importers:
         specifier: 0.104.1
         version: 0.104.1(constructs@10.8.1)
       skills:
-        specifier: 1.9.0
-        version: 1.9.0
+        specifier: 1.10.1
+        version: 1.10.1
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -507,8 +507,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  skills@1.9.0:
-    resolution: {integrity: sha512-8p27fa6SnpDLrGIpqbhNIHg8+uukR2lg/0qDoKPk85pU3/zyXiU67tEjvXHLrzybBefIAWpWZ2Oc+enlvSSVqg==}
+  skills@1.10.1:
+    resolution: {integrity: sha512-1MeCSbmkj2h67upAOckv0Wvo22hjnghhJGp7NeBWkmWe0+1Pmmat5apbNd+RfmzpJZHMyD00Ztk+YojglGS6bQ==}
     engines: {node: '>=22.20.0'}
     hasBin: true
 
@@ -541,7 +541,7 @@ snapshots:
       prettier: 3.9.9
       prettier-plugin-ini: 1.3.0
 
-  '@langri-sha/projen-project@0.56.0(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.9.0)(typescript@6.0.3)':
+  '@langri-sha/projen-project@0.56.0(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)':
     dependencies:
       constructs: 10.8.1
       hosted-git-info: 10.1.1
@@ -577,7 +577,7 @@ snapshots:
     optionalDependencies:
       '@langri-sha/prettier': 0.4.11(prettier@3.9.9)
       prettier: 3.9.9
-      skills: 1.9.0
+      skills: 1.10.1
       typescript: 6.0.3
 
   '@langri-sha/tsconfig@3.0.0(typescript@6.0.3)':
@@ -746,7 +746,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  skills@1.9.0:
+  skills@1.10.1:
     dependencies:
       nostics: 1.4.0
       tar: 7.5.24
