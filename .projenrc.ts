@@ -9,7 +9,7 @@ const project = new Project({
     authorUrl: 'https://langri-sha.com',
     bugsUrl: 'https://github.com/langri-sha/docker-keybase/issues',
     homepage: 'https://github.com/langri-sha/docker-keybase/#readme',
-    minNodeVersion: '24.22.1',
+    minNodeVersion: '26.15.0',
     repository: 'langri-sha/docker-keybase',
     type: 'module',
 

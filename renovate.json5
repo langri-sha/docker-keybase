@@ -19,7 +19,7 @@
     {
       description: 'Keep Node.js typings on the major supported by the runtime',
       matchPackageNames: ['@types/node'],
-      allowedVersions: '^24',
+      allowedVersions: '^26',
     },
     {
       description: 'A newer Node.js release within a major raises the minimum of the project, so wait to be asked',
