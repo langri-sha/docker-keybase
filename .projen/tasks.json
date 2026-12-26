@@ -46,7 +46,7 @@
       },
       "steps": [
         {
-          "exec": "skills experimental_sync -a claude-code -y --include ."
+          "exec": "skills experimental_sync -a claude-code -y --no-gitignore --include ."
         }
       ]
     },
