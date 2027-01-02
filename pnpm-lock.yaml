@@ -287,8 +287,8 @@ packages:
     resolution: {integrity: sha512-DeOnSPAvOndYKfw075gt8yZzQ7S2hNztw34zBTfhIzLhmBTswIBg5/y+pqu/VD5cYWm5goAFTusDmUEmKZ0PEQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  lru-cache@11.6.6:
-    resolution: {integrity: sha512-Heyr7jU6mBSH7OHibrSrq9YqnGbWmIoYpJgGwhht+5bKBRHK1yPNf/OFk+1MnWTewID1IoALBqctcte5zvu/Kw==}
+  lru-cache@11.6.8:
+    resolution: {integrity: sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==}
     engines: {node: 20 || >=22}
 
   nostics@1.4.0:
@@ -496,8 +496,8 @@ packages:
     engines: {node: '>=22.20.0'}
     hasBin: true
 
-  tar@8.2.1:
-    resolution: {integrity: sha512-UEFA/1FvBZJDftJjqng+aNGmjCOno9kKg2dpKeXDFwn08CwPCfkPOsVj1ChABiMDs/BMPvRMo11KAsKAxh+C5A==}
+  tar@8.2.4:
+    resolution: {integrity: sha512-AuMVS/ogNu+hQOm99w0Xp5ploZmO7EbPxXEV7hwy3E5IWj5eRdoO8CaXRdHHhascsTVN7DcGrVTb/YWpOajjiw==}
     engines: {node: '>=22'}
 
   typescript@6.0.3:
@@ -564,9 +564,9 @@ snapshots:
 
   hosted-git-info@10.1.1:
     dependencies:
-      lru-cache: 11.6.6
+      lru-cache: 11.6.8
 
-  lru-cache@11.6.6: {}
+  lru-cache@11.6.8: {}
 
   nostics@1.4.0: {}
 
@@ -717,10 +717,10 @@ snapshots:
   skills@1.12.2:
     dependencies:
       nostics: 1.4.0
-      tar: 8.2.1
+      tar: 8.2.4
       yaml: 2.9.1
 
-  tar@8.2.1: {}
+  tar@8.2.4: {}
 
   typescript@6.0.3: {}
 
